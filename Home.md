@@ -1,3 +1,5 @@
+**English** · [[Français|Accueil]]
+
 # Showcase Room: team wiki
 
 Working notes for our ft_transcendence project. The code and the official documentation live in the [repository](https://github.com/Komorebi-32/Transcendance). This wiki holds the notes that change too often to go through a pull request.
@@ -26,3 +28,4 @@ Rule of thumb: if a note describes how the code works, or records a decision the
 - **Locally:** `git clone https://github.com/Komorebi-32/Transcendance.wiki.git`, edit the Markdown files, then commit and push. The wiki is a separate repository, so these commits never touch `main`.
 - A file's name is its page title, with hyphens for spaces: `Meeting-notes.md` is the page "Meeting notes".
 - Link to another page with `[[Page name]]`, or `[[shown text|Page name]]`.
+- Every page exists in English and in French, with a link at the top to switch. When you change one, update the other in the same edit. Meeting pages are the exception: write them in either language, they are not translated.

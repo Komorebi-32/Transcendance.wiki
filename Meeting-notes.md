@@ -1,12 +1,16 @@
+**English** · [[Français|Comptes rendus]]
+
 # Meeting notes
 
-One page per meeting, named `Meeting YYYY-MM-DD` (file `Meeting-YYYY-MM-DD.md`), so the pages sort by date. Add each new page at the top of the list below.
+One page per meeting, titled `Meeting YYYY-MM-DD`, so the pages sort by date. Write it in English or in French: meeting pages are not translated.
+
+Add each new page at the top of the list below. Copy its title from the page itself rather than typing it: GitHub turns the hyphens of a title into a look-alike character (‐), so a typed `-` gives a broken link.
 
 ## Meetings
 
-<!-- Newest first, for example: - [[Meeting 2026-12-02]]: weekly meeting, room hotspots -->
+<!-- Newest first, for example: - [[Meeting 2026‐12‐02]]: weekly meeting, room hotspots -->
 
-_No meetings recorded yet._
+- [[Meeting 2026‐12‐03]]: group progress, socket.io, who builds what in v1
 
 ## Template
 

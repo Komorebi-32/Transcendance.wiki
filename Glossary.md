@@ -1,3 +1,5 @@
+**English** · [[Français|Glossaire]]
+
 # Glossary
 
 The words of our stack, in plain language and in alphabetical order. Add a term when you had to look it up: someone else will need it too.
