@@ -2,9 +2,9 @@
 
 # Meeting notes
 
-One page per meeting, titled `Meeting YYYY-MM-DD`, so the pages sort by date. Write it in English or in French: meeting pages are not translated.
+One page per meeting, titled `Meeting YYYY-MM-DD`, so the pages sort by date. Like every page of this wiki, it has a French version, titled `Réunion YYYY-MM-DD`, with a link at the top to switch language.
 
-Add each new page at the top of the list below. Copy its title from the page itself rather than typing it: GitHub turns the hyphens of a title into a look-alike character (‐), so a typed `-` gives a broken link.
+Add each new page at the top of the list below, and its French version at the top of the list on [[Comptes rendus]]. Copy titles from the pages themselves rather than typing them: GitHub turns the hyphens of a title into a look-alike character (‐), so a typed `-` gives a broken link.
 
 ## Meetings
 
@@ -18,6 +18,8 @@ Add each new page at the top of the list below. Copy its title from the page its
 Copy this into a new page:
 
 ```markdown
+**English** · [[Français|Réunion YYYY‐MM‐DD]]
+
 # Meeting YYYY-MM-DD
 
 **Present:**

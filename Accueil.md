@@ -28,4 +28,4 @@ Règle simple : si une note décrit comment marche le code, ou garde la trace d'
 - **En local :** `git clone https://github.com/Komorebi-32/Transcendance.wiki.git`, modifie les fichiers Markdown, puis commite et pousse. Le wiki est un dépôt séparé, donc ces commits ne touchent jamais `main`.
 - Le nom d'un fichier est le titre de sa page, avec des tirets à la place des espaces : `Comptes-rendus.md` est la page « Comptes rendus ».
 - Pour faire un lien vers une autre page : `[[Nom de la page]]`, ou `[[texte affiché|Nom de la page]]`.
-- Chaque page existe en anglais et en français, avec un lien en haut pour changer de langue. Quand tu modifies l'une, mets l'autre à jour dans la même modification. Seule exception, les comptes rendus de réunion : écris-les dans la langue de ton choix, ils ne sont pas traduits.
+- Chaque page existe en anglais et en français, avec un lien en haut pour changer de langue. Quand tu modifies l'une, mets l'autre à jour dans la même modification.
