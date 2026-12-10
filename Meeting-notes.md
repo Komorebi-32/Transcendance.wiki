@@ -10,6 +10,7 @@ Add each new page at the top of the list below. Copy its title from the page its
 
 <!-- Newest first, for example: - [[Meeting 2026‐12‐02]]: weekly meeting, room hotspots -->
 
+- [[Meeting 2026‐12‐11]]: content moderation scope (agenda)
 - [[Meeting 2026‐12‐03]]: group progress, socket.io, who builds what in v1
 
 ## Template
