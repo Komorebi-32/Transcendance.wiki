@@ -8,6 +8,7 @@ Une page par réunion, intitulée `Meeting AAAA-MM-JJ`, pour que les pages se tr
 
 Ajoute chaque nouvelle page française en haut de la liste ci-dessous, et sa version anglaise en haut de la liste de [[Meeting notes]]. Copie les titres depuis les pages elles-mêmes plutôt que de les taper : GitHub remplace les tirets d'un titre par un caractère qui leur ressemble (‐), donc un `-` tapé au clavier donne un lien cassé.
 
+- [[Réunion 2026‐12‐21]] : boîte à outils UI, prochaines étapes, cadrage de la v2 (ordre du jour)
 - [[Réunion 2026‐12‐11]] : périmètre de la modération de contenu (ordre du jour)
 - [[Réunion 2026‐12‐03]] : avancement des groupes, socket.io, qui construit quoi dans la v1
 
